@@ -1,0 +1,28 @@
+name: CI - Code Style Check
+
+on: [pull_request]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  checkstyle:
+    runs-on: ubuntu-latest
+
+    steps:
+      #Step 1: checkout the repository
+      - name: Checkout repository
+        uses: actions/checkout@v3
+        with:
+          token: ${{ secrets.MM_TOKEN }}
+
+      #Step 2: run CheckStyle
+      #source: https://github.com/marketplace/actions/checkstyle-for-java
+      - name: Run Check Style
+        uses: nikitasavinov/checkstyle-action@master
+        with:
+          github_token: ${{ secrets.MM_TOKEN }}
+          reporter: github-pr-review
+          level: warning
+          checkstyle_config: ./checkstyle/2IP90_checks.xml
+          

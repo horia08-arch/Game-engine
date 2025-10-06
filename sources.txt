@@ -1,0 +1,32 @@
+AABB Collision, SAT collision and repelling after collision.
+https://www.youtube.com/watch?v=oOEnWQZIePs&t=91s
+
+Some engine conventions are loosely based on Roblox's game engine
+most notably the use of studs for world space units, the use of instance for objects in the world.
+https://create.roblox.com/docs/reference/engine
+
+General git usage
+Git & GitHub tutorial for beginners EP1 - EP7
+Purpose of git, installation of git, how git works, creating a repository, staging files, making commits, undoing things
+https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR
+
+Advanced github
+Git & GitHub tutorial for beginners EP8 - EP11
+Branches, Merging Branches, Github, Collaborating on GitHub, Forking & Contributing
+https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR
+
+Checkstyle action for github
+https://github.com/marketplace/actions/checkstyle-for-java
+
+General stuff with the game engine, especially the SAT collision: Building an engine playlist
+https://www.youtube.com/@two-bitcoding8018
+
+CI Pipeline: checkout failing:
+https://github.com/actions/checkout/issues/254
+
+SAT collision detection AND response:
+https://www.metanetsoftware.com/2016/n-tutorial-a-collision-detection-and-response
+
+Some clarification regarding Java's thread
+https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/doc-files/threadPrimitiveDeprecation.html
+https://stackoverflow.com/questions/1087475/when-does-javas-thread-sleep-throw-interruptedexception
